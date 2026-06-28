@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Login</title>
+
+<style>
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2, #6dd5ed);
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Center container */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Login box */
+.login-box {
+  width: 100%;
+  max-width: 360px;
+  padding: 25px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+
+  text-align: center;
+  color: white;
+}
+
+/* Heading */
+.login-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #ff7e5f, #feb47b, #ff6a88);
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+
+button:hover {
+  background: linear-gradient(135deg, #6dd5ed, #764ba2, #667eea);
+  transform: scale(1.05);
+}
+
+/* Links */
+.extra-links {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.extra-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.extra-links a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 15px;
+  color: white;
+  font-size: 14px;
+}
+
+
+@media (max-width: 480px) {
+
+  .login-box {
+    padding: 18px;
+  }
+
+  .login-box h2 {
+    font-size: 20px;
+  }
+
+  input {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  button {
+    padding: 11px;
+    font-size: 14px;
+  }
+
+  .extra-links {
+    font-size: 12px;
+  }
+
+  .site-footer {
+    font-size: 12px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main">
+  <div class="login-box">
+    <h2>LOGIN</h2>
+
+    <input type="text" placeholder="Username" required>
+    <input type="password" placeholder="Password" required>
+
+    <button>Login</button>
+
+    <div class="extra-links">
+      <a href="#">Forgot Password?</a> |
+      <a href="#">Sign Up</a>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>© 2026 ABISHA R</p>
+</footer>
+
+</body>
+</html>
